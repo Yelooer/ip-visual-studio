@@ -1,0 +1,70 @@
+App:
+  Name: "videoBackend"
+  Debug: true
+
+Server:
+  Port: ":8010"
+
+CORS:
+  AllowAllOrigins: true
+  AllowedOrigins:
+    - "http://127.0.0.1:3000"
+    - "http://localhost:3000"
+    - "http://127.0.0.1:5173"
+    - "http://localhost:5173"
+
+Logs:
+  FileName: "storage/logs/videoBackend.logs"
+  TextFormat: "json"
+  TimePrecision: "millisecond"
+  MaxSizeMB: 10
+  MaxBackups: 7
+  MaxAgeDays: 15
+  Compress: false
+
+Storage:
+  MediaURL: "/media/"
+  MediaRoot: "pythonbackend/media"
+  StorageURL: "/storage/"
+  StorageRoot: "storage"
+  ImageDir: "image"
+  VideoDir: "video"
+  DateLayout: "2006-01-02"
+
+Redis:
+  Host: "localhost"
+  Port: 6379
+  Password: ""
+  QueueDB: 0
+  ResultDB: 1
+  PubSubDB: 2
+  CacheDB: 4
+  Prefix: "video_backend"
+
+Queue:
+  VisibilityTimeoutSec: 10800
+  AcceptContent:
+    - "json"
+  TaskSerializer: "json"
+  ResultSerializer: "json"
+  Timezone: "Asia/Shanghai"
+
+Jianying:
+  DraftFolder: ""
+
+Agent:
+  ServerBaseURL: "http://127.0.0.1:9002"
+  ServerUsername: ""
+  ServerPassword: ""
+  MCPAccessToken: ""
+  ModelProviderID: ""
+  ModelID: ""
+  ModelVariant: ""
+  RemoteAgentName: ""
+  ShowFreeModels: false
+  OpenCodeConfigFile: ""
+  ManagedProviderPrefix: "ai_story"
+  DefaultProviderNPM: "@ai-sdk/openai-compatible"
+
+AIProfiles:
+  File: "config/ai_model_profiles.yaml"

@@ -1,0 +1,16 @@
+text:
+  api_url: "https://example.com/v1/chat/completions"
+  api_key: ""
+  model: "example-text-model"
+
+image:
+  api_url: "https://example.com/v1/images/generations"
+  api_key: ""
+  model: "example-image-model"
+  resolution: "944x1664"
+
+video:
+  api_url: "https://example.com/v1/video/create"
+  api_key: ""
+  model: "example-video-model"
+  duration: 10

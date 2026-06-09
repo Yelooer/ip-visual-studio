@@ -1,0 +1,64 @@
+# Local IDE and workspace state
+.idea/
+.vscode/
+.tmp/
+.tmp*
+**/.tmp*
+*.go.*
+*.py.*
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*secrets*
+*credential*
+*credentials*
+
+# Local configuration overrides containing credentials
+*.local.yml
+*.local.yaml
+config/*.local.yml
+config/*.local.yaml
+pythonbackend/config/*.local.yml
+pythonbackend/config/*.local.yaml
+
+# Database files and dumps
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.dump
+*.bak
+pythonbackend/data/
+
+# Runtime output, uploads, generated media
+storage/
+pythonbackend/media/
+pythonbackend/staticfiles/
+*.log
+*.out
+log.txt
+runserver.*.log
+
+# Build and dependency output
+dist/
+frontend/dist/
+frontend/src/output.css
+frontend/node_modules/
+node_modules/
+handler.test
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Go test/cache artifacts
+*.test
+coverage.out
